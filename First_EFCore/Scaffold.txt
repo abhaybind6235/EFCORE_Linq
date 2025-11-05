@@ -1,0 +1,7 @@
+
+
+
+Scaffold-DbContext "Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=EF_CoreDb;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models -Context First_EFCoreDbContext -Force
+
+
+

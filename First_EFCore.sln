@@ -1,0 +1,73 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First_EFCore.Web", "First_EFCore\First_EFCore.Web.csproj", "{C7501E2E-C353-4D8C-957D-B322745DB4FA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{0CEED1E7-CD38-4CDA-9DFE-20A3856EB844} = {0CEED1E7-CD38-4CDA-9DFE-20A3856EB844}
+		{76BC5155-5810-4B70-8780-36ACB717781C} = {76BC5155-5810-4B70-8780-36ACB717781C}
+		{CF963E21-11D3-468E-B89B-E7EEBD2E614F} = {CF963E21-11D3-468E-B89B-E7EEBD2E614F}
+		{F0C40CC9-40E1-4B37-B21E-08D35362A7E1} = {F0C40CC9-40E1-4B37-B21E-08D35362A7E1}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First_EFCore.Core", "First_EFCore.Core\First_EFCore.Core.csproj", "{F0C40CC9-40E1-4B37-B21E-08D35362A7E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First_EFCore.Data", "First_EFCore.Data\First_EFCore.Data.csproj", "{D5E4A969-363D-4FEB-8A8F-6B787DDBB846}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First_EFCore.Dto", "First_EFCore.Dto\First_EFCore.Dto.csproj", "{76BC5155-5810-4B70-8780-36ACB717781C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First_EFCore.Repo", "First_EFCore.Repo\First_EFCore.Repo.csproj", "{0CEED1E7-CD38-4CDA-9DFE-20A3856EB844}"
+	ProjectSection(ProjectDependencies) = postProject
+		{76BC5155-5810-4B70-8780-36ACB717781C} = {76BC5155-5810-4B70-8780-36ACB717781C}
+		{CF963E21-11D3-468E-B89B-E7EEBD2E614F} = {CF963E21-11D3-468E-B89B-E7EEBD2E614F}
+		{D5E4A969-363D-4FEB-8A8F-6B787DDBB846} = {D5E4A969-363D-4FEB-8A8F-6B787DDBB846}
+		{F0C40CC9-40E1-4B37-B21E-08D35362A7E1} = {F0C40CC9-40E1-4B37-B21E-08D35362A7E1}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First_EFCore.Services", "First_EFCore.Services\First_EFCore.Services.csproj", "{CF963E21-11D3-468E-B89B-E7EEBD2E614F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First_EFCore.WebAPI", "First_EFCore.WebAPI\First_EFCore.WebAPI.csproj", "{4757756B-E006-4BFB-B234-AA0C38FF820B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7501E2E-C353-4D8C-957D-B322745DB4FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7501E2E-C353-4D8C-957D-B322745DB4FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7501E2E-C353-4D8C-957D-B322745DB4FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7501E2E-C353-4D8C-957D-B322745DB4FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0C40CC9-40E1-4B37-B21E-08D35362A7E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0C40CC9-40E1-4B37-B21E-08D35362A7E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0C40CC9-40E1-4B37-B21E-08D35362A7E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0C40CC9-40E1-4B37-B21E-08D35362A7E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5E4A969-363D-4FEB-8A8F-6B787DDBB846}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5E4A969-363D-4FEB-8A8F-6B787DDBB846}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5E4A969-363D-4FEB-8A8F-6B787DDBB846}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5E4A969-363D-4FEB-8A8F-6B787DDBB846}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76BC5155-5810-4B70-8780-36ACB717781C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76BC5155-5810-4B70-8780-36ACB717781C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76BC5155-5810-4B70-8780-36ACB717781C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76BC5155-5810-4B70-8780-36ACB717781C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CEED1E7-CD38-4CDA-9DFE-20A3856EB844}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CEED1E7-CD38-4CDA-9DFE-20A3856EB844}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CEED1E7-CD38-4CDA-9DFE-20A3856EB844}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CEED1E7-CD38-4CDA-9DFE-20A3856EB844}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF963E21-11D3-468E-B89B-E7EEBD2E614F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF963E21-11D3-468E-B89B-E7EEBD2E614F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF963E21-11D3-468E-B89B-E7EEBD2E614F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF963E21-11D3-468E-B89B-E7EEBD2E614F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4757756B-E006-4BFB-B234-AA0C38FF820B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4757756B-E006-4BFB-B234-AA0C38FF820B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4757756B-E006-4BFB-B234-AA0C38FF820B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4757756B-E006-4BFB-B234-AA0C38FF820B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1DEA9738-AA45-40BF-8AAC-4FA470AABE15}
+	EndGlobalSection
+EndGlobal
